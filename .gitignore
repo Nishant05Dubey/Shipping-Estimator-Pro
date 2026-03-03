@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# IDE/Editor
+.idea/
+.vscode/
+
+# Build targets
+backend/target/
+
+# Local env files
+.env
+.env.local
+
+# Temp local files
+backend/maven.zip
+backend/apache-maven-3.9.6/
+*.resolved
